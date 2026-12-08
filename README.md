@@ -1,4 +1,4 @@
-[![MasterHead](https://www.assignmentexpert.com/blog/wp-content/uploads/2019/10/hardest-programming-language.png)](https://adnan760.io)
+[![MasterHead](https://static.vecteezy.com/system/resources/previews/012/720/076/non_2x/remote-work-social-media-banner-freelancer-working-distant-on-pc-from-home-linkedin-cover-self-employed-occupation-header-cartoon-flat-illustration-vector.jpg)](https://adnan760.io)
 <h1 align="center">Hi 👋, I'm Adnan Wagle</h1>
 
 <img align="right" alt="Coding" width="300" src="https://www.cymorg.com/assets/images/exp03.gif">
